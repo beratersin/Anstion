@@ -1,5 +1,5 @@
 # Anstion
-Aniston is a customizable multiple-choice quiz application.
+Anstion is a customizable multiple-choice quiz application.
 
 Anstion is a multiple-choice quiz app built to make studying, practicing, and testing knowledge clean and distraction-free. Its core idea is to let users create, organize, and play through their own portable JSON question pools without accounts, clutter, or unnecessary complexity—working seamlessly both in the browser and as a standalone Python desktop app.
 
